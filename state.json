@@ -1,0 +1,83 @@
+{
+  "updatedAt": "2026-12-22T07:15:00.000Z",
+  "clientVersion": "1.2.5",
+  "modelCatalog": [
+    {
+      "key": "opus-5.5",
+      "displayName": "Opus 5.5",
+      "costMultiplier": 0.7,
+      "contextWindow": 1000000,
+      "adaptiveThinking": true
+    },
+    {
+      "key": "gemini-4-argon",
+      "displayName": "Gemini 4 Argon",
+      "costMultiplier": 0.6,
+      "contextWindow": 1000000,
+      "adaptiveThinking": false
+    },
+    {
+      "key": "sonnet-5.5",
+      "displayName": "Sonnet 5.5",
+      "costMultiplier": 0.5,
+      "contextWindow": 1000000,
+      "adaptiveThinking": true
+    },
+    {
+      "key": "gemini-4-neon",
+      "displayName": "Gemini 4 Neon",
+      "costMultiplier": 0.35,
+      "contextWindow": 1000000,
+      "adaptiveThinking": false
+    },
+    {
+      "key": "grok-4.6",
+      "displayName": "Grok 4.6",
+      "costMultiplier": 0.2,
+      "contextWindow": 2000000,
+      "adaptiveThinking": false
+    },
+    {
+      "key": "glm-5.3",
+      "displayName": "GLM 5.3",
+      "costMultiplier": 0.12,
+      "contextWindow": 200000,
+      "adaptiveThinking": false
+    },
+    {
+      "key": "kimi-k3.1-pro",
+      "displayName": "Kimi K3.1 Pro",
+      "costMultiplier": 0.12,
+      "contextWindow": 256000,
+      "adaptiveThinking": false
+    },
+    {
+      "key": "gpt-6.2-sol",
+      "displayName": "GPT-6.2 Sol",
+      "costMultiplier": 0.6,
+      "contextWindow": 1050000,
+      "adaptiveThinking": false
+    },
+    {
+      "key": "gpt-6.1-terra",
+      "displayName": "GPT-6.1 Terra",
+      "costMultiplier": 0.35,
+      "contextWindow": 1050000,
+      "adaptiveThinking": false
+    },
+    {
+      "key": "gemini-3.8-flash",
+      "displayName": "Gemini 3.8 Flash",
+      "costMultiplier": 0.1,
+      "contextWindow": 1000000,
+      "adaptiveThinking": false
+    }
+  ],
+  "planFeatures": {
+    "super_mode": false,
+    "claude_opus": true,
+    "claude_fable": false,
+    "audio_generation": true,
+    "model_generation": true
+  }
+}
